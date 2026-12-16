@@ -1,0 +1,592 @@
+{
+	"brand": {
+		"name": "Rihlah Umroh",
+		"short": "Rihlah"
+	},
+	"meta": {
+		"description": "Rihlah Umroh, travel umroh di Jakarta Timur sejak 2014. Paket Reguler 9 hari dan Plus Turki 12 hari, rombongan kecil, hotel jalan kaki ke masjid, satu muthawif dari berangkat sampai pulang."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi",
+		"home": "Beranda Rihlah Umroh"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"add": "Tambah"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak dapat dibatalkan."
+	},
+	"toast": {
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"agree": "Centang persetujuan untuk melanjutkan.",
+		"passport": "Nomor paspor 1 huruf dan 7 angka."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"phone": "Nomor telepon",
+		"address": "Alamat"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi",
+		"all": "Semua"
+	},
+	"error": {
+		"title": "Terjadi kesalahan",
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang Anda cari tidak tersedia atau sudah dipindahkan.",
+		"home": "Kembali ke beranda"
+	},
+	"dash": {
+		"title": "Peta Kursi",
+		"vsLast": "vs bulan lalu",
+		"seat": {
+			"paid": "Lunas",
+			"part": "Cicilan",
+			"hold": "Ditahan",
+			"free": "Kosong",
+			"none": "Tidak ada"
+		},
+		"seatMap": {
+			"title": "Denah kursi",
+			"pick": "Pilih keberangkatan",
+			"hint": "Pilih kursi",
+			"held": "Kursi {id} ditahan 24 jam (demo).",
+			"hold": "Tahan kursi",
+			"name": "Jamaah",
+			"room": "Kamar",
+			"paid": "Terbayar",
+			"docs": "Dokumen"
+		},
+		"kpi": {
+			"title": "Ringkasan",
+			"seats": "Kursi terisi",
+			"paid": "Total terbayar",
+			"due": "Sisa tagihan",
+			"docs": "Jamaah dokumen belum beres"
+		},
+		"target": {
+			"title": "Target Desember",
+			"unit": "kursi terisi",
+			"sub": "Kurang {n} kursi"
+		},
+		"status": {
+			"title": "Status kursi",
+			"unit": "kursi"
+		},
+		"revenue": {
+			"title": "Terbayar per paket"
+		},
+		"funnel": {
+			"title": "Alur pendaftar",
+			"lead": "Prospek",
+			"talk": "Konsultasi",
+			"dp": "DP masuk",
+			"paid": "Lunas",
+			"go": "Berangkat"
+		},
+		"weekly": {
+			"title": "Pendaftar mingguan",
+			"unit": "12 minggu",
+			"w": "M"
+		},
+		"queue": {
+			"title": "Perlu ditindak",
+			"visa": "Visa belum terbit",
+			"late": "Cicilan terlambat",
+			"mening": "Belum vaksin meningitis",
+			"manifest": "Manifest siap dikunci"
+		}
+	},
+	"landing": {
+		"nav": {
+			"promise": "Janji",
+			"price": "Paket",
+			"schedule": "Jadwal",
+			"reviews": "Ulasan",
+			"faq": "Tanya jawab",
+			"office": "Kantor",
+			"cta": "Daftar umroh",
+			"staff": "Masuk",
+			"menu": "Buka menu",
+			"closeMenu": "Tutup menu",
+			"main": "Menu situs"
+		},
+		"hero": {
+			"line1": "Umroh yang tidak",
+			"line2": "terburu-buru.",
+			"glyph": "Koper kabin keras dengan tiket boarding terselip di sabuknya",
+			"sub": "Rihlah Umroh, travel umroh di Jakarta Timur sejak 2014. Paket Reguler 9 hari dan Plus Turki 12 hari, rombongan kecil, dan satu muthawif yang sama dari berangkat sampai pulang.",
+			"ctaPrice": "Lihat paket dan harga",
+			"ctaJoin": "Daftar umroh",
+			"address": "Jl. Pemuda No. 48, Rawamangun, Jakarta Timur. Senin sampai Sabtu, 09.00 sampai 17.00."
+		},
+		"promise": {
+			"kicker": "Janji kami",
+			"title": "Lima janji yang kami tulis sebelum Anda sempat bertanya.",
+			"intro": "Kami pernah menjadi pemandu jamaah. Kami tahu persis di mana jamaah biasanya dibuat tergesa, dan di sini kami menolaknya satu per satu.",
+			"photoNote": "Foto suasana",
+			"items": [
+				{
+					"title": "Satu muthawif untuk 14 jamaah, tidak lebih.",
+					"text": "Grup berangkat 40 sampai 42 orang, dibagi tiga regu. Anda tidak perlu mencari muthawif di tengah kerumunan, dan beliau hafal nama Anda sejak hari kedua.",
+					"alt": "Jamaah memenuhi pelataran Masjidil Haram saat tawaf"
+				},
+				{
+					"title": "Hotel yang bisa dicapai berjalan kaki.",
+					"text": "Sakinah Tower 250 meter dari Masjidil Haram, Anwar Residence 200 meter dari Masjid Nabawi. Yang kami tulis adalah jarak jalan kaki, bukan istilah \"area sekitar\".",
+					"alt": "Serambi masjid berpilar putih dengan lantai marmer yang mengilap"
+				},
+				{
+					"title": "Penerbangan langsung, tanpa transit.",
+					"text": "Jakarta ke Madinah sekitar sembilan jam. Kursi lorong kami sediakan lebih dulu untuk jamaah lansia dan yang membawa kursi roda.",
+					"alt": "Sayap pesawat di atas awan terlihat dari jendela kabin"
+				},
+				{
+					"title": "Manasik tiga kali bertemu muka.",
+					"text": "Di kantor Rawamangun, bersama muthawif yang nanti mendampingi. Sa'i, miqat, dan doa dilatih sampai hafal, bukan diputar lewat video.",
+					"alt": "Lorong masjid berlengkung dengan langit-langit berukir dan lantai ubin"
+				},
+				{
+					"title": "Plus Turki: ibadah dulu, jalan-jalan kemudian.",
+					"text": "Tiga malam di Istanbul datang setelah ibadah di Tanah Suci selesai. Pikiran sudah tenang, kaki tidak lagi dikejar jadwal.",
+					"alt": "Kubah dan menara masjid di Istanbul dengan langit senja"
+				}
+			]
+		},
+		"price": {
+			"kicker": "Paket dan harga",
+			"title": "Harga per orang. Visa dan tiket sudah di dalamnya.",
+			"room": "Tipe kamar",
+			"rooms": {
+				"quad": "Quad, 4 orang",
+				"triple": "Triple, 3 orang",
+				"double": "Double, 2 orang"
+			},
+			"perPerson": "per orang",
+			"seatsNote": "Harga dikunci begitu DP Rp 5.000.000 kami terima.",
+			"included": "Sudah termasuk",
+			"includedText": "Tiket pesawat langsung, visa, hotel, makan tiga kali sehari, bus ber-AC, tiga kali manasik, perlengkapan, dan air zamzam 5 liter.",
+			"excluded": "Belum termasuk",
+			"excludedText": "Pembuatan paspor, vaksin meningitis, dan kebutuhan pribadi.",
+			"photoAlt": "Menara masjid dan deretan lampu taman saat senja di Istanbul",
+			"photoCaption": "Istanbul, hari ke-10 rombongan Maret",
+			"items": [
+				{
+					"name": "Reguler 9 Hari",
+					"meta": "Makkah 4 malam, Madinah 4 malam",
+					"hotel": "Sakinah Tower dan Anwar Residence, bintang 4"
+				},
+				{
+					"name": "Reguler 12 Hari",
+					"meta": "Makkah 6 malam, Madinah 5 malam",
+					"hotel": "Sakinah Tower dan Anwar Residence, bintang 4"
+				},
+				{
+					"name": "Plus Turki 12 Hari",
+					"meta": "Makkah 4, Madinah 4, Istanbul 3 malam",
+					"hotel": "Sakinah Tower dan Taibah Grand, bintang 5"
+				},
+				{
+					"name": "Ramadan 14 Hari",
+					"meta": "Makkah 8 malam, Madinah 5 malam",
+					"hotel": "Menara Zamrud dan Taibah Grand, bintang 5"
+				},
+				{
+					"name": "Keluarga 9 Hari",
+					"meta": "Makkah 4 malam, Madinah 4 malam, kamar berdekatan",
+					"hotel": "Sakinah Tower dan Anwar Residence, minimal 4 orang"
+				}
+			]
+		},
+		"schedule": {
+			"kicker": "Keberangkatan berikutnya",
+			"title": "Kursi yang masih ada",
+			"left": "Sisa {n} kursi",
+			"full": "Kursi penuh",
+			"depart": "Berangkat",
+			"leader": "Muthawif",
+			"book": "Amankan kursi",
+			"pkg": {
+				"RG9": "Reguler 9 Hari",
+				"RG12": "Reguler 12 Hari",
+				"TR12": "Plus Turki 12 Hari",
+				"RM14": "Ramadan 14 Hari",
+				"KL9": "Keluarga 9 Hari"
+			},
+			"note": "Kursi dihitung dari grup 40 sampai 42 jamaah. Daftar tunggu dibuka bila penuh."
+		},
+		"reviews": {
+			"kicker": "Kata jamaah",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"pick": "Pilih ulasan",
+			"seat": "Kursi",
+			"items": [
+				{
+					"quote": "Ibu saya 71 tahun dan memakai kursi roda. Muthawifnya hafal nama ibu di hari kedua, dan tidak sekali pun beliau disuruh cepat.",
+					"name": "Sri Wahyuni",
+					"city": "Bekasi",
+					"trip": "Reguler 9 Hari, Maret 2026",
+					"seat": "24C"
+				},
+				{
+					"quote": "Kami berempat sekeluarga. Hotelnya benar-benar bisa ditempuh jalan kaki, jadi bapak yang lututnya bermasalah tetap bisa subuh berjamaah di masjid.",
+					"name": "Ridwan Lubis",
+					"city": "Depok",
+					"trip": "Keluarga 9 Hari, Oktober 2026",
+					"seat": "31A"
+				},
+				{
+					"quote": "Istanbul datang setelah ibadah, jadi pikiran sudah tenang. Fotonya bagus, tapi yang paling saya ingat justru manasik di kantor Rawamangun itu.",
+					"name": "Aisyah Siregar",
+					"city": "Jakarta Selatan",
+					"trip": "Plus Turki 12 Hari, Mei 2026",
+					"seat": "22F"
+				}
+			]
+		},
+		"faq": {
+			"kicker": "Tanya jawab",
+			"title": "Yang paling sering ditanyakan di meja kami.",
+			"items": [
+				{
+					"q": "Apa bedanya Reguler dan Plus Turki?",
+					"a": "Reguler murni Makkah dan Madinah. Plus Turki menambah tiga malam di Istanbul setelah ibadah selesai, dengan hotel bintang 5 di Madinah."
+				},
+				{
+					"q": "Berapa DP, dan boleh dicicil?",
+					"a": "DP Rp 5.000.000 mengunci kursi dan harga. Sisanya boleh dicicil tanpa bunga, lunas paling lambat 30 hari sebelum berangkat."
+				},
+				{
+					"q": "Saya perempuan di bawah 45 tahun. Harus bersama mahram?",
+					"a": "Aturan mahram mengikuti ketentuan terbaru yang berlaku. Datang atau tulis ke kami, dokumen tambahannya kami bantu siapkan."
+				},
+				{
+					"q": "Paspor saya belum ada. Masih bisa ikut?",
+					"a": "Bisa. Kami antar ke kantor imigrasi. Paspor harus berlaku minimal 8 bulan dari tanggal berangkat, dengan nama yang sama di semua dokumen."
+				},
+				{
+					"q": "Vaksin meningitis diurus siapa?",
+					"a": "Kami jadwalkan bersama-sama di klinik rekanan. Buku kuning Anda dibawa saat manifest dikunci."
+				},
+				{
+					"q": "Kalau batal berangkat, uang kembali?",
+					"a": "Sebelum visa terbit, uang kembali dipotong biaya administrasi Rp 1.500.000. Setelah visa terbit, potongan mengikuti tiket dan hotel yang sudah dibayar, tertulis di surat perjanjian."
+				}
+			]
+		},
+		"office": {
+			"kicker": "Kantor kami",
+			"title": "Datang saja, ada teh hangat.",
+			"addressLabel": "Alamat",
+			"address": "Jl. Pemuda No. 48, Rawamangun, Jakarta Timur 13220",
+			"hoursLabel": "Jam buka",
+			"hours": [
+				"Senin sampai Jumat, 09.00 sampai 17.00",
+				"Sabtu, 09.00 sampai 14.00",
+				"Minggu dengan janji temu"
+			],
+			"contactLabel": "Hubungi",
+			"phone": "0812-5550-0148 (WhatsApp)",
+			"email": "halo@rihlah.contoh.id",
+			"mapLabel": "Peta sederhana letak kantor Rihlah Umroh di Rawamangun",
+			"mapStreet1": "Jl. Pemuda",
+			"mapStreet2": "Jl. Balai Pustaka",
+			"mapOffice": "Rihlah Umroh",
+			"mapBus": "Halte",
+			"mapMosque": "Masjid",
+			"form": {
+				"title": "Titip nomor Anda",
+				"note": "Kami menelepon dalam satu hari kerja. Tidak ada kewajiban membayar.",
+				"name": "Nama lengkap",
+				"phone": "Nomor WhatsApp",
+				"phoneHint": "Contoh: 0812-5550-0148",
+				"pkg": "Paket yang diminati",
+				"month": "Bulan berangkat",
+				"people": "Jumlah jamaah",
+				"submit": "Kirim permintaan",
+				"sending": "Mengirim",
+				"success": "Terima kasih, {name}. Kami menghubungi lewat WhatsApp dalam satu hari kerja (demo, tidak ada data terkirim).",
+				"modalTitle": "Daftar umroh",
+				"waTitle": "Tanya lewat WhatsApp"
+			},
+			"months": [
+				"Januari 2027",
+				"Februari 2027",
+				"Maret 2027",
+				"April 2027",
+				"Mei 2027",
+				"Juni 2027"
+			]
+		},
+		"footer": {
+			"blurb": "Travel umroh dan haji khusus berizin PPIU. Berdiri 2014, berkantor di Rawamangun.",
+			"contact": "Kontak",
+			"visit": "Kunjungan",
+			"social": "Media sosial",
+			"socialItems": [
+				"Instagram @rihlah.umroh",
+				"Facebook Rihlah Umroh",
+				"YouTube Rihlah Umroh"
+			],
+			"staff": "Masuk staf",
+			"rights": "Hak cipta dilindungi.",
+			"credit": "Template oleh SumberDev"
+		}
+	},
+	"pkg": {
+		"title": "Paket Umroh",
+		"add": "Tambah paket",
+		"days": "{n} hari",
+		"col": {
+			"id": "Kode",
+			"name": "Paket",
+			"start": "Berangkat",
+			"hotel": "Hotel Makkah / Madinah",
+			"airline": "Maskapai",
+			"price": "Harga quad",
+			"seats": "Kursi",
+			"status": "Status"
+		},
+		"form": {
+			"quota": "Kuota kursi"
+		},
+		"strip": {
+			"status": "Status kuota",
+			"fill": "Terisi per paket",
+			"price": "Harga quad",
+			"unit": "juta Rp"
+		}
+	},
+	"jam": {
+		"title": "Data Jamaah",
+		"add": "Tambah jamaah",
+		"yrs": "th",
+		"solo": "Mandiri",
+		"gender": {
+			"F": "Perempuan",
+			"M": "Laki-laki"
+		},
+		"room": {
+			"quad": "Quad",
+			"triple": "Triple",
+			"double": "Double"
+		},
+		"col": {
+			"id": "ID",
+			"name": "Nama",
+			"passport": "No. paspor",
+			"mahram": "Mahram",
+			"dep": "Grup",
+			"room": "Kamar",
+			"docs": "Dokumen",
+			"pkg": "Paket"
+		},
+		"form": {
+			"gender": "Jenis kelamin",
+			"age": "Usia",
+			"city": "Kota",
+			"roomType": "Tipe kamar"
+		},
+		"strip": {
+			"age": "Usia jamaah",
+			"city": "Kota asal",
+			"room": "Tipe kamar"
+		}
+	},
+	"dep": {
+		"title": "Jadwal Keberangkatan",
+		"add": "Tambah grup",
+		"manifest": "Unduh manifest",
+		"manifestDone": "Manifest disiapkan (demo, tidak ada berkas diunduh).",
+		"col": {
+			"id": "Grup",
+			"date": "Tanggal",
+			"pkg": "Paket",
+			"guide": "Muthawif",
+			"flight": "Penerbangan",
+			"seats": "Kursi",
+			"status": "Status"
+		},
+		"form": {
+			"quota": "Kuota kursi"
+		},
+		"strip": {
+			"next": "Berangkat berikutnya",
+			"status": "Status grup",
+			"month": "Kursi terisi per bulan",
+			"unit": "kursi"
+		}
+	},
+	"pay": {
+		"title": "Cicilan dan Pembayaran",
+		"add": "Catat pembayaran",
+		"none": "Belum ada",
+		"col": {
+			"name": "Jamaah",
+			"dep": "Grup",
+			"total": "Total",
+			"paid": "Terbayar",
+			"rest": "Sisa",
+			"progress": "Progres",
+			"due": "Jatuh tempo",
+			"stage": "Tahap"
+		},
+		"form": {
+			"id": "ID jamaah",
+			"idError": "ID jamaah tidak ditemukan.",
+			"amount": "Nominal (Rp)",
+			"method": "Metode"
+		},
+		"method": {
+			"transfer": "Transfer bank",
+			"cash": "Tunai",
+			"qris": "QRIS"
+		},
+		"strip": {
+			"stage": "Tahap pembayaran",
+			"unit": "jamaah",
+			"total": "Terbayar dan sisa",
+			"due": "Jatuh tempo 4 minggu",
+			"million": "juta Rp",
+			"w": "M"
+		}
+	},
+	"doc": {
+		"title": "Dokumen dan Visa",
+		"add": "Perbarui dokumen",
+		"col": {
+			"name": "Jamaah",
+			"dep": "Grup",
+			"score": "Skor"
+		},
+		"kinds": {
+			"passport": "Paspor",
+			"visa": "Visa",
+			"mening": "Meningitis",
+			"book": "Buku kuning",
+			"photo": "Foto"
+		},
+		"strip": {
+			"visa": "Status visa",
+			"done": "Dokumen beres",
+			"score": "Jamaah per skor"
+		}
+	},
+	"shell": {
+		"branch": "Cabang",
+		"branches": {
+			"timur": "Jakarta Timur",
+			"bekasi": "Bekasi",
+			"depok": "Depok"
+		},
+		"search": "Cari jamaah",
+		"noResult": "Tidak ada hasil.",
+		"page": "Halaman",
+		"shift": "Shift pagi, 08.00 sampai 14.00",
+		"quickJamaah": "Jamaah",
+		"quickPayment": "Pembayaran",
+		"userName": "Dimas Pratama",
+		"userRole": "Admin dokumen, cabang Jakarta Timur",
+		"viewSite": "Lihat website",
+		"logout": "Keluar"
+	},
+	"nav": {
+		"dashboard": "Beranda",
+		"paket": "Paket Umroh",
+		"jamaah": "Data Jamaah",
+		"keberangkatan": "Jadwal Keberangkatan",
+		"pembayaran": "Cicilan dan Pembayaran",
+		"dokumen": "Dokumen dan Visa"
+	},
+	"status": {
+		"open": "Tersedia",
+		"few": "Hampir penuh",
+		"full": "Penuh",
+		"closed": "Ditutup",
+		"scheduled": "Terjadwal",
+		"manifest": "Manifest final",
+		"departed": "Sedang berangkat",
+		"arrived": "Sudah pulang",
+		"delayed": "Ditunda",
+		"dp": "DP",
+		"installment": "Cicilan",
+		"paid": "Lunas",
+		"late": "Terlambat",
+		"ok": "Beres",
+		"wip": "Diproses",
+		"missing": "Belum ada"
+	},
+	"auth": {
+		"backToSite": "Kembali ke website",
+		"greeting": "Ruang kerja Rihlah Umroh. Masuk untuk mengurus keberangkatan hari ini.",
+		"demoNote": "Halaman demo. Tidak ada data yang dikirim ke server.",
+		"login": {
+			"title": "Masuk",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Staf baru?",
+			"register": "Buat akun",
+			"success": "Berhasil masuk. Selamat bekerja!"
+		},
+		"register": {
+			"title": "Akun staf baru",
+			"branch": "Cabang",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya setuju menjaga kerahasiaan data jamaah.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat. Selamat bergabung!"
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Periksa email Anda",
+			"sentText": "Jika {email} terdaftar, tautan pengaturan ulang sudah dikirim."
+		}
+	}
+}

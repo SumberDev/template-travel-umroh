@@ -1,0 +1,231 @@
+/*
+ * Token desain Rihlah Umroh (Emas Malam). SATU-SATUNYA tempat mengganti warna & font.
+ * Hue primer/aksen dijaga di 36 sampai 90 (emas dan terakota), tidak ada biru/ungu.
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/crimson-pro';
+@import '@fontsource-variable/schibsted-grotesk';
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Schibsted Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Crimson Pro Variable', ui-serif, Georgia, serif;
+
+	/* Primer: emas */
+	--color-primary-50: oklch(0.975 0.02 90);
+	--color-primary-100: oklch(0.95 0.045 90);
+	--color-primary-200: oklch(0.9 0.08 88);
+	--color-primary-300: oklch(0.86 0.105 87);
+	--color-primary-400: oklch(0.82 0.115 86);
+	--color-primary-500: oklch(0.78 0.12 85);
+	--color-primary-600: oklch(0.66 0.115 82);
+	--color-primary-700: oklch(0.52 0.1 78);
+	--color-primary-800: oklch(0.43 0.085 75);
+	--color-primary-900: oklch(0.36 0.07 72);
+	--color-primary-950: oklch(0.26 0.05 70);
+
+	/* Aksen: terakota */
+	--color-accent-50: oklch(0.97 0.02 50);
+	--color-accent-100: oklch(0.94 0.04 48);
+	--color-accent-200: oklch(0.88 0.07 46);
+	--color-accent-300: oklch(0.8 0.1 44);
+	--color-accent-400: oklch(0.7 0.13 42);
+	--color-accent-500: oklch(0.62 0.14 40);
+	--color-accent-600: oklch(0.54 0.13 38);
+	--color-accent-700: oklch(0.46 0.11 36);
+	--color-accent-800: oklch(0.38 0.09 35);
+	--color-accent-900: oklch(0.32 0.07 34);
+	--color-accent-950: oklch(0.24 0.05 33);
+
+	--radius-card: 10px;
+	--shadow-card: 0 1px 0 oklch(1 0 0 / 0.04) inset, 0 10px 30px -18px oklch(0.2 0.03 70 / 0.35);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.975 0.012 85);
+	--surface: oklch(0.995 0.005 85);
+	--surface-2: oklch(0.953 0.015 85);
+	--line: oklch(0.87 0.022 85);
+	--fg: oklch(0.2 0.015 70);
+	--muted: oklch(0.43 0.02 75);
+	--primary: var(--color-primary-700);
+	--primary-fg: oklch(0.99 0.01 90);
+	--primary-soft: oklch(0.945 0.045 90);
+	--primary-soft-fg: var(--color-primary-800);
+	--accent: var(--color-accent-600);
+	--accent-fg: oklch(0.99 0.01 60);
+	--ring: var(--color-primary-600);
+	--gold: oklch(0.72 0.12 85);
+	--ink-panel: oklch(0.2 0.015 70);
+	--c1: oklch(0.66 0.115 82);
+	--c2: oklch(0.58 0.14 40);
+	--c3: oklch(0.6 0.09 150);
+	--c4: oklch(0.8 0.06 85);
+	--c5: oklch(0.55 0.02 75);
+	--grid: oklch(0.2 0.015 70 / 0.1);
+	--photo-filter: none;
+}
+
+.dark {
+	--page: oklch(0.15 0.008 75);
+	--surface: oklch(0.19 0.01 75);
+	--surface-2: oklch(0.23 0.012 75);
+	--line: oklch(0.31 0.016 80);
+	--fg: oklch(0.95 0.01 85);
+	--muted: oklch(0.73 0.02 80);
+	--primary: oklch(0.8 0.12 85);
+	--primary-fg: oklch(0.2 0.03 70);
+	--primary-soft: oklch(0.29 0.045 82);
+	--primary-soft-fg: var(--color-primary-200);
+	--accent: oklch(0.7 0.13 42);
+	--accent-fg: oklch(0.17 0.03 40);
+	--ring: oklch(0.8 0.12 85);
+	--gold: oklch(0.8 0.12 85);
+	--ink-panel: oklch(0.11 0.008 75);
+	--c1: oklch(0.8 0.12 85);
+	--c2: oklch(0.7 0.13 42);
+	--c3: oklch(0.72 0.09 150);
+	--c4: oklch(0.5 0.05 85);
+	--c5: oklch(0.62 0.02 80);
+	--grid: oklch(0.95 0.01 85 / 0.1);
+	--photo-filter: brightness(0.78) saturate(0.92);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-gold: var(--gold);
+	--color-ink: var(--ink-panel);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+		scroll-behavior: smooth;
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-300);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+.font-display {
+	font-variation-settings: 'wght' 520;
+}
+
+/* Foto: ikut tema (lebih redup di mode gelap). */
+.ph {
+	filter: var(--photo-filter);
+	transition: filter 0.4s;
+}
+
+/* Perforasi tiket: garis putus-putus dan sobekan setengah lingkaran. */
+.perf {
+	border-top: 2px dotted var(--line);
+}
+.perf-v {
+	border-left: 2px dotted var(--line);
+}
+.stub {
+	position: relative;
+}
+.stub::before,
+.stub::after {
+	content: '';
+	position: absolute;
+	left: var(--stub-x, 72%);
+	width: 18px;
+	height: 18px;
+	margin-left: -9px;
+	border-radius: 999px;
+	background: var(--page);
+	border: 1px solid var(--line);
+}
+.stub::before {
+	top: -9px;
+	clip-path: inset(50% 0 0 0);
+}
+.stub::after {
+	bottom: -9px;
+	clip-path: inset(0 0 50% 0);
+}
+
+/* Pola bintang delapan + rute terbang untuk latar auth. Warna dari token supaya ikut tema. */
+.pattern-star {
+	background-color: var(--page);
+	background-image: var(--star-url);
+	background-size: 120px 120px;
+}
+
+/* Kartu kaca buram ringan. */
+.glass {
+	background: color-mix(in oklab, var(--surface) 78%, transparent);
+	-webkit-backdrop-filter: blur(10px);
+	backdrop-filter: blur(10px);
+}
+
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+.sd-toast-in {
+	animation: sd-toast-in 200ms ease-out;
+}
+@keyframes sd-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+}
+.sd-fade {
+	animation: sd-fade 350ms ease-out;
+}
+@keyframes sd-fade {
+	from {
+		transform: translateY(6px);
+	}
+}

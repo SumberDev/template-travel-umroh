@@ -1,0 +1,592 @@
+{
+	"brand": {
+		"name": "Rihlah Umroh",
+		"short": "Rihlah"
+	},
+	"meta": {
+		"description": "Rihlah Umroh, an Umrah travel agency in East Jakarta since 2014. Regular 9-day and Turkey Plus 12-day packages, small groups, hotels within walking distance of the mosque, one guide from departure to return."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Ganti bahasa ke Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications",
+		"home": "Rihlah Umroh home"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"add": "Add"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this record?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"created": "New record added.",
+		"updated": "Record updated.",
+		"deleted": "Record deleted."
+	},
+	"validation": {
+		"required": "This field is required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number greater than zero.",
+		"agree": "Tick the agreement to continue.",
+		"passport": "Passport number: 1 letter and 7 digits."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"phone": "Phone number",
+		"address": "Address"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "No matching records.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions",
+		"all": "All"
+	},
+	"error": {
+		"title": "Something went wrong",
+		"notFound": "Page not found",
+		"description": "The page you are looking for is unavailable or has moved.",
+		"home": "Back to home"
+	},
+	"dash": {
+		"title": "Seat Map",
+		"vsLast": "vs last month",
+		"seat": {
+			"paid": "Paid",
+			"part": "Instalment",
+			"hold": "On hold",
+			"free": "Empty",
+			"none": "None"
+		},
+		"seatMap": {
+			"title": "Seat map",
+			"pick": "Choose a departure",
+			"hint": "Pick a seat",
+			"held": "Seat {id} held for 24 hours (demo).",
+			"hold": "Hold seat",
+			"name": "Pilgrim",
+			"room": "Room",
+			"paid": "Paid",
+			"docs": "Documents"
+		},
+		"kpi": {
+			"title": "Summary",
+			"seats": "Seats filled",
+			"paid": "Total paid",
+			"due": "Outstanding",
+			"docs": "Pilgrims with open documents"
+		},
+		"target": {
+			"title": "December target",
+			"unit": "seats filled",
+			"sub": "{n} seats to go"
+		},
+		"status": {
+			"title": "Seat status",
+			"unit": "seats"
+		},
+		"revenue": {
+			"title": "Paid by package"
+		},
+		"funnel": {
+			"title": "Signup funnel",
+			"lead": "Leads",
+			"talk": "Consulted",
+			"dp": "Deposit in",
+			"paid": "Paid off",
+			"go": "Departed"
+		},
+		"weekly": {
+			"title": "Weekly signups",
+			"unit": "12 weeks",
+			"w": "W"
+		},
+		"queue": {
+			"title": "Needs action",
+			"visa": "Visas not issued",
+			"late": "Overdue instalments",
+			"mening": "No meningitis vaccine",
+			"manifest": "Manifests ready to lock"
+		}
+	},
+	"landing": {
+		"nav": {
+			"promise": "Promises",
+			"price": "Packages",
+			"schedule": "Departures",
+			"reviews": "Reviews",
+			"faq": "FAQ",
+			"office": "Office",
+			"cta": "Join an Umrah",
+			"staff": "Sign in",
+			"menu": "Open menu",
+			"closeMenu": "Close menu",
+			"main": "Site menu"
+		},
+		"hero": {
+			"line1": "An Umrah that",
+			"line2": "doesn't rush.",
+			"glyph": "A hard-shell cabin suitcase with a boarding pass tucked under its strap",
+			"sub": "Rihlah Umroh, an Umrah travel agency in East Jakarta since 2014. Regular 9-day and Turkey Plus 12-day packages, small groups, and the same guide from departure to return.",
+			"ctaPrice": "See packages and prices",
+			"ctaJoin": "Join an Umrah",
+			"address": "Jl. Pemuda No. 48, Rawamangun, East Jakarta. Monday to Saturday, 09:00 to 17:00."
+		},
+		"promise": {
+			"kicker": "Our promises",
+			"title": "Five promises we wrote before you had a chance to ask.",
+			"intro": "We used to be pilgrim guides ourselves. We know exactly where groups usually get hurried, and we turn that down one by one.",
+			"photoNote": "Atmosphere photo",
+			"items": [
+				{
+					"title": "One guide for 14 pilgrims, never more.",
+					"text": "Groups fly with 40 to 42 people, split into three squads. You never hunt for your guide in a crowd, and they know your name by day two.",
+					"alt": "Pilgrims filling the Masjid al-Haram courtyard during tawaf"
+				},
+				{
+					"title": "Hotels you can actually walk from.",
+					"text": "Sakinah Tower is 250 metres from Masjid al-Haram, Anwar Residence 200 metres from the Prophet's Mosque. We print walking distance, not \"nearby area\".",
+					"alt": "A white-pillared mosque arcade with polished marble floor"
+				},
+				{
+					"title": "Direct flights, no layovers.",
+					"text": "Jakarta to Madinah takes about nine hours. Aisle seats go first to elderly pilgrims and anyone travelling with a wheelchair.",
+					"alt": "An aircraft wing above the clouds seen through a cabin window"
+				},
+				{
+					"title": "Three manasik sessions, face to face.",
+					"text": "At our Rawamangun office, with the guide who will travel with you. Sa'i, miqat and prayers are practised until they stick, not played from a video.",
+					"alt": "An arched mosque corridor with a carved ceiling and tiled floor"
+				},
+				{
+					"title": "Turkey Plus: worship first, sightseeing after.",
+					"text": "Three nights in Istanbul come after your time in the Holy Land. Your mind is settled and your feet are no longer chasing a schedule.",
+					"alt": "Domes and minarets in Istanbul under a dusk sky"
+				}
+			]
+		},
+		"price": {
+			"kicker": "Packages and prices",
+			"title": "Price per person. Visa and flights already inside.",
+			"room": "Room type",
+			"rooms": {
+				"quad": "Quad, 4 people",
+				"triple": "Triple, 3 people",
+				"double": "Double, 2 people"
+			},
+			"perPerson": "per person",
+			"seatsNote": "Your price is locked once we receive the IDR 5,000,000 deposit.",
+			"included": "Included",
+			"includedText": "Direct flights, visa, hotels, three meals a day, air-conditioned coach, three manasik sessions, travel kit, and 5 litres of zamzam water.",
+			"excluded": "Not included",
+			"excludedText": "Passport issuance, meningitis vaccine, and personal spending.",
+			"photoAlt": "A mosque minaret and a row of park lamps at dusk in Istanbul",
+			"photoCaption": "Istanbul, day 10 of the March group",
+			"items": [
+				{
+					"name": "Regular 9 Days",
+					"meta": "Makkah 4 nights, Madinah 4 nights",
+					"hotel": "Sakinah Tower and Anwar Residence, 4 star"
+				},
+				{
+					"name": "Regular 12 Days",
+					"meta": "Makkah 6 nights, Madinah 5 nights",
+					"hotel": "Sakinah Tower and Anwar Residence, 4 star"
+				},
+				{
+					"name": "Turkey Plus 12 Days",
+					"meta": "Makkah 4, Madinah 4, Istanbul 3 nights",
+					"hotel": "Sakinah Tower and Taibah Grand, 5 star"
+				},
+				{
+					"name": "Ramadan 14 Days",
+					"meta": "Makkah 8 nights, Madinah 5 nights",
+					"hotel": "Menara Zamrud and Taibah Grand, 5 star"
+				},
+				{
+					"name": "Family 9 Days",
+					"meta": "Makkah 4 nights, Madinah 4 nights, adjoining rooms",
+					"hotel": "Sakinah Tower and Anwar Residence, 4 people minimum"
+				}
+			]
+		},
+		"schedule": {
+			"kicker": "Next departures",
+			"title": "Seats still open",
+			"left": "{n} seats left",
+			"full": "Fully booked",
+			"depart": "Departs",
+			"leader": "Guide",
+			"book": "Secure a seat",
+			"pkg": {
+				"RG9": "Regular 9 Days",
+				"RG12": "Regular 12 Days",
+				"TR12": "Turkey Plus 12 Days",
+				"RM14": "Ramadan 14 Days",
+				"KL9": "Family 9 Days"
+			},
+			"note": "Seats count from groups of 40 to 42 pilgrims. A waiting list opens when a group is full."
+		},
+		"reviews": {
+			"kicker": "In their words",
+			"prev": "Previous review",
+			"next": "Next review",
+			"pick": "Choose a review",
+			"seat": "Seat",
+			"items": [
+				{
+					"quote": "My mother is 71 and uses a wheelchair. Her guide knew her name by day two, and not once was she told to hurry.",
+					"name": "Sri Wahyuni",
+					"city": "Bekasi",
+					"trip": "Regular 9 Days, March 2026",
+					"seat": "24C"
+				},
+				{
+					"quote": "There were four of us from one family. The hotel really was walkable, so my father, with his bad knee, could still pray fajr in the mosque with everyone.",
+					"name": "Ridwan Lubis",
+					"city": "Depok",
+					"trip": "Family 9 Days, October 2026",
+					"seat": "31A"
+				},
+				{
+					"quote": "Istanbul came after the worship, so my mind was already at ease. The photos are lovely, but what I remember most is the manasik at the Rawamangun office.",
+					"name": "Aisyah Siregar",
+					"city": "South Jakarta",
+					"trip": "Turkey Plus 12 Days, May 2026",
+					"seat": "22F"
+				}
+			]
+		},
+		"faq": {
+			"kicker": "FAQ",
+			"title": "What people ask most often at our front desk.",
+			"items": [
+				{
+					"q": "What is the difference between Regular and Turkey Plus?",
+					"a": "Regular is Makkah and Madinah only. Turkey Plus adds three nights in Istanbul after the worship is done, with a 5-star hotel in Madinah."
+				},
+				{
+					"q": "How much is the deposit, and can I pay in instalments?",
+					"a": "A deposit of IDR 5,000,000 locks your seat and price. The rest can be paid in interest-free instalments, settled at least 30 days before departure."
+				},
+				{
+					"q": "I am a woman under 45. Do I need a mahram?",
+					"a": "The mahram rule follows the latest regulations. Visit or message us and we will help prepare the extra documents."
+				},
+				{
+					"q": "I do not have a passport yet. Can I still join?",
+					"a": "Yes. We accompany you to the immigration office. A passport must be valid for at least 8 months from departure, with the same name on every document."
+				},
+				{
+					"q": "Who arranges the meningitis vaccine?",
+					"a": "We schedule it for the whole group at a partner clinic. You bring your yellow book when the manifest is locked."
+				},
+				{
+					"q": "If I cancel, do I get a refund?",
+					"a": "Before the visa is issued, you get a refund minus an administration fee of IDR 1,500,000. After that, deductions follow the tickets and hotels already paid, stated in the agreement."
+				}
+			]
+		},
+		"office": {
+			"kicker": "Our office",
+			"title": "Just drop by. There is hot tea.",
+			"addressLabel": "Address",
+			"address": "Jl. Pemuda No. 48, Rawamangun, East Jakarta 13220",
+			"hoursLabel": "Opening hours",
+			"hours": [
+				"Monday to Friday, 09:00 to 17:00",
+				"Saturday, 09:00 to 14:00",
+				"Sunday by appointment"
+			],
+			"contactLabel": "Contact",
+			"phone": "0812-5550-0148 (WhatsApp)",
+			"email": "halo@rihlah.contoh.id",
+			"mapLabel": "A simple map showing the Rihlah Umroh office in Rawamangun",
+			"mapStreet1": "Jl. Pemuda",
+			"mapStreet2": "Jl. Balai Pustaka",
+			"mapOffice": "Rihlah Umroh",
+			"mapBus": "Bus stop",
+			"mapMosque": "Mosque",
+			"form": {
+				"title": "Leave your number",
+				"note": "We call within one working day. You are under no obligation to pay.",
+				"name": "Full name",
+				"phone": "WhatsApp number",
+				"phoneHint": "Example: 0812-5550-0148",
+				"pkg": "Package of interest",
+				"month": "Departure month",
+				"people": "Number of pilgrims",
+				"submit": "Send request",
+				"sending": "Sending",
+				"success": "Thank you, {name}. We will reach you on WhatsApp within one working day (demo, nothing was sent).",
+				"modalTitle": "Join an Umrah",
+				"waTitle": "Ask on WhatsApp"
+			},
+			"months": [
+				"January 2027",
+				"February 2027",
+				"March 2027",
+				"April 2027",
+				"May 2027",
+				"June 2027"
+			]
+		},
+		"footer": {
+			"blurb": "Licensed Umrah and special Hajj travel agency. Founded in 2014, based in Rawamangun.",
+			"contact": "Contact",
+			"visit": "Visit",
+			"social": "Social media",
+			"socialItems": [
+				"Instagram @rihlah.umroh",
+				"Facebook Rihlah Umroh",
+				"YouTube Rihlah Umroh"
+			],
+			"staff": "Staff sign in",
+			"rights": "All rights reserved.",
+			"credit": "Template by SumberDev"
+		}
+	},
+	"pkg": {
+		"title": "Umrah Packages",
+		"add": "Add package",
+		"days": "{n} days",
+		"col": {
+			"id": "Code",
+			"name": "Package",
+			"start": "Departs",
+			"hotel": "Makkah / Madinah hotel",
+			"airline": "Airline",
+			"price": "Quad price",
+			"seats": "Seats",
+			"status": "Status"
+		},
+		"form": {
+			"quota": "Seat quota"
+		},
+		"strip": {
+			"status": "Quota status",
+			"fill": "Filled per package",
+			"price": "Quad price",
+			"unit": "million IDR"
+		}
+	},
+	"jam": {
+		"title": "Pilgrims",
+		"add": "Add pilgrim",
+		"yrs": "y/o",
+		"solo": "Solo",
+		"gender": {
+			"F": "Female",
+			"M": "Male"
+		},
+		"room": {
+			"quad": "Quad",
+			"triple": "Triple",
+			"double": "Double"
+		},
+		"col": {
+			"id": "ID",
+			"name": "Name",
+			"passport": "Passport no.",
+			"mahram": "Mahram",
+			"dep": "Group",
+			"room": "Room",
+			"docs": "Documents",
+			"pkg": "Package"
+		},
+		"form": {
+			"gender": "Gender",
+			"age": "Age",
+			"city": "City",
+			"roomType": "Room type"
+		},
+		"strip": {
+			"age": "Pilgrim ages",
+			"city": "Home city",
+			"room": "Room type"
+		}
+	},
+	"dep": {
+		"title": "Departures",
+		"add": "Add group",
+		"manifest": "Download manifest",
+		"manifestDone": "Manifest prepared (demo, no file downloaded).",
+		"col": {
+			"id": "Group",
+			"date": "Date",
+			"pkg": "Package",
+			"guide": "Guide",
+			"flight": "Flight",
+			"seats": "Seats",
+			"status": "Status"
+		},
+		"form": {
+			"quota": "Seat quota"
+		},
+		"strip": {
+			"next": "Next departure",
+			"status": "Group status",
+			"month": "Seats filled per month",
+			"unit": "seats"
+		}
+	},
+	"pay": {
+		"title": "Instalments and Payments",
+		"add": "Record payment",
+		"none": "None yet",
+		"col": {
+			"name": "Pilgrim",
+			"dep": "Group",
+			"total": "Total",
+			"paid": "Paid",
+			"rest": "Balance",
+			"progress": "Progress",
+			"due": "Due date",
+			"stage": "Stage"
+		},
+		"form": {
+			"id": "Pilgrim ID",
+			"idError": "Pilgrim ID not found.",
+			"amount": "Amount (IDR)",
+			"method": "Method"
+		},
+		"method": {
+			"transfer": "Bank transfer",
+			"cash": "Cash",
+			"qris": "QRIS"
+		},
+		"strip": {
+			"stage": "Payment stage",
+			"unit": "pilgrims",
+			"total": "Paid and balance",
+			"due": "Due in 4 weeks",
+			"million": "million IDR",
+			"w": "W"
+		}
+	},
+	"doc": {
+		"title": "Documents and Visas",
+		"add": "Update documents",
+		"col": {
+			"name": "Pilgrim",
+			"dep": "Group",
+			"score": "Score"
+		},
+		"kinds": {
+			"passport": "Passport",
+			"visa": "Visa",
+			"mening": "Meningitis",
+			"book": "Yellow book",
+			"photo": "Photo"
+		},
+		"strip": {
+			"visa": "Visa status",
+			"done": "Documents done",
+			"score": "Pilgrims per score"
+		}
+	},
+	"shell": {
+		"branch": "Branch",
+		"branches": {
+			"timur": "East Jakarta",
+			"bekasi": "Bekasi",
+			"depok": "Depok"
+		},
+		"search": "Search pilgrims",
+		"noResult": "No results.",
+		"page": "Page",
+		"shift": "Morning shift, 08:00 to 14:00",
+		"quickJamaah": "Pilgrim",
+		"quickPayment": "Payment",
+		"userName": "Dimas Pratama",
+		"userRole": "Document admin, East Jakarta branch",
+		"viewSite": "View website",
+		"logout": "Sign out"
+	},
+	"nav": {
+		"dashboard": "Home",
+		"paket": "Umrah Packages",
+		"jamaah": "Pilgrims",
+		"keberangkatan": "Departures",
+		"pembayaran": "Instalments and Payments",
+		"dokumen": "Documents and Visas"
+	},
+	"status": {
+		"open": "Available",
+		"few": "Almost full",
+		"full": "Full",
+		"closed": "Closed",
+		"scheduled": "Scheduled",
+		"manifest": "Manifest final",
+		"departed": "On the trip",
+		"arrived": "Returned",
+		"delayed": "Postponed",
+		"dp": "Deposit",
+		"installment": "Instalment",
+		"paid": "Paid off",
+		"late": "Overdue",
+		"ok": "Done",
+		"wip": "In process",
+		"missing": "Missing"
+	},
+	"auth": {
+		"backToSite": "Back to website",
+		"greeting": "The Rihlah Umroh workspace. Sign in to look after today's departures.",
+		"demoNote": "Demo page. No data is sent to any server.",
+		"login": {
+			"title": "Sign in",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "New staff?",
+			"register": "Create an account",
+			"success": "Signed in. Have a good shift!"
+		},
+		"register": {
+			"title": "New staff account",
+			"branch": "Branch",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I agree to keep pilgrim data confidential.",
+			"submit": "Create account",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in",
+			"success": "Account created. Welcome aboard!"
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "If {email} is registered, a reset link has been sent."
+		}
+	}
+}
